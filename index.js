@@ -15,6 +15,7 @@ const TRIGGERS = [
   { text: '🍎 [Mythical] Galaxy', alertChannel: '1561911747831398440', message: '@everyone - GALAXY HIT!' },
   { text: '🍎 [Mythical] Empyrean', alertChannel: '1561911833760366674', message: '@everyone - EMPYREAN HIT!' },
   { text: '🍎 [Mythical] Ember', alertChannel: '1561911763102994512', message: '@everyone - EMBER HIT!' },
+  { text: '[Blox Fruit] Kitsune', alertChannel: '1573377002386489496', message: '@everyone KITSUNE HIT!' },
 ];
 
 const PAINT_ITEMS = [
