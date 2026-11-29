@@ -44,7 +44,6 @@ client.on('messageCreate', async (message) => {
     ].join(' '))
   ].join(' ');
 
-  // Regular triggers
   for (const trigger of TRIGGERS) {
     if (fullText.includes(trigger.text)) {
       const messageLink = `https://discord.com/channels/${message.guild.id}/${message.channel.id}/${message.id}`;
@@ -55,12 +54,10 @@ client.on('messageCreate', async (message) => {
     }
   }
 
-  // Paint items - count total quantity
   let totalPaint = 0;
   const foundItems = [];
 
   for (const item of PAINT_ITEMS) {
-    // Match item followed by optional "- Nx" to get quantity
     const regex = new RegExp(item.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?:\\s*-\\s*(\\d+)x)?', 'g');
     let match;
     while ((match = regex.exec(fullText)) !== null) {
