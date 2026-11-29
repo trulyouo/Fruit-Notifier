@@ -2,7 +2,7 @@
   "name": "fruit-notifier",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": { "start": "node index.js" },
+  "scripts": { "start": "node --max-old-space-size=128 index.js" },
   "dependencies": {
     "discord.js": "^14.0.0"
   }
